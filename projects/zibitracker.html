@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZibiTracker — Emergency AAI Geolocator | Ameen Bardien</title>
+  <meta name="description" content="ZibiTracker: Field-tested standalone GPS/GSM and spoken-alert attachment with passive acoustic horn (+14 dB) for adrenaline auto-injectors, plus FMEA and Biodesign analysis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand" aria-label="Ameen Bardien Home">
+        <span class="brand-mark">AB</span>
+        <span>Ameen Bardien</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="../index.html#projects" class="active">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme"></button>
+        <a href="../assets/Ameen_Bardien_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta" style="padding: 9px 16px; font-size: 0.86rem;">View Résumé (PDF)</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="breadcrumb">&larr; Back to All Projects</a>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;">
+          <span class="badge badge-pub">Field-Tested Embedded Prototype</span>
+          <span class="badge badge-dark">Medical Device Design · UCT (2017)</span>
+        </div>
+        <h1 class="case-title">ZibiTracker — Emergency Geolocator for Adrenaline Auto-Injectors</h1>
+        <p class="case-subtitle">
+          A phone-independent emergency locating and spoken-alert attachment built around the UCT ZibiPen adrenaline auto-injector—field-tested across four real-world environments to benchmark alert latency, outdoor GPS fix accuracy, passive acoustic horn gain, and indoor failure modes.
+        </p>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <div class="meta-cell-label">Outdoor GPS Error</div>
+            <div class="meta-cell-val">7 – 16 m vs. Smartphone</div>
+          </div>
+          <div class="meta-cell">
+            <div class="meta-cell-label">Initial Alert Latency</div>
+            <div class="meta-cell-val">23 – 26 s (Before GPS Fix)</div>
+          </div>
+          <div class="meta-cell">
+            <div class="meta-cell-label">Passive Acoustic Horn</div>
+            <div class="meta-cell-val">+14 dB Gain (60 &rarr; 74 dB)</div>
+          </div>
+          <div class="meta-cell">
+            <div class="meta-cell-label">Risk &amp; Design Process</div>
+            <div class="meta-cell-val">FMEA · Biodesign · ISO 13485</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-layout">
+      <!-- TOP SECTION: Four-Site Field Verification & What Failed -->
+      <section class="case-block">
+        <h2>Four-Site Field Verification: What Worked &amp; What Failed</h2>
+        <p>
+          Rather than waiting for a cold GPS satellite lock before alerting caregivers, firmware immediately dispatches a cellular emergency SMS upon safety-cap removal (<strong>23–26 s across all 4 sites</strong>), plays spoken instructions for bystanders, and streams clickable Google Maps coordinate links once a valid NMEA fix arrives (<strong>40–64 s outdoors</strong>). Field trials across four Cape Town sites verified outdoor fixes within <strong>7–16 m</strong> of a smartphone reference, while explicitly recording the <strong>indoor GPS failure</strong> in the Medical Anatomy Building (600 s timeout, sky-view obstructed).
+        </p>
+
+        <div class="spec-table-wrap">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Field Test Location</th>
+                <th>GPS Offset vs. Phone</th>
+                <th>Initial Alert / Fix SMS</th>
+                <th>Ambient Noise</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Newlands Forest (Canopy)</td>
+                <td>7 m</td>
+                <td>25 s / 55 s</td>
+                <td>30 dB</td>
+              </tr>
+              <tr>
+                <td>Rondebosch Commons (Open)</td>
+                <td>10 m</td>
+                <td>23 s / 40 s</td>
+                <td>66 dB</td>
+              </tr>
+              <tr>
+                <td>Medical Campus Parking</td>
+                <td>16 m</td>
+                <td>26 s / 64 s</td>
+                <td>59 dB</td>
+              </tr>
+              <tr>
+                <td>Medical Anatomy Building (Indoor)</td>
+                <td>No fix (sky-view blocked)</td>
+                <td>26 s / N/A (600 s timeout)</td>
+                <td>65 dB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="figure-grid">
+          <figure class="figure-card">
+            <button type="button" class="figure-stage light-mat" aria-label="Expand figure: Live Field-Test SMS Output">
+              <img src="../assets/images/zibi/zibi-sms.png" alt="Smartphone screenshot showing live SMS emergency alert and clickable Google Maps coordinates transmitted by ZibiTracker" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Two-Stage Emergency Alert Output:</strong> First SMS notifies the caregiver immediately upon cap removal (so a failure to acquire GPS indoors still triggers action), followed by a clickable Google Maps link once coordinates lock.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <button type="button" class="figure-stage" aria-label="Expand figure: Assembled 3D-Printed ZibiTracker Prototype">
+              <img src="../assets/images/zibi/zibi-prototype-side.jpg" alt="Assembled 3D-printed orange ZibiTracker housing with mock green ZibiPen auto-injector inserted" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Assembled Prototype &amp; FMEA Priorities:</strong> Combining field results with FMEA ranked audible loudness in noisy rooms (RPN 400) and indoor positioning (RPN 256) as the top redesign priorities alongside custom-PCB miniaturization.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Hardware Prototype, Trigger CAD, Horn & Schematic -->
+      <section class="case-block">
+        <h2>Embedded Hardware, Trigger Mechanism &amp; Passive Acoustic Horn</h2>
+        <p>
+          To eliminate smartphone Bluetooth pairing dependencies for children suffering anaphylaxis, ZibiTracker integrates a custom 3.3 V compact Arduino Uno (25×55 mm), <strong>FGPMMOPA6H</strong> GPS patch module (−165 dBm), <strong>SIM800L</strong> quad-band GSM module, and <strong>WTV020</strong> spoken-alert audio player powered by a 4.4 V / 2.2 A LT317 regulator sized for 2 A GSM transmit bursts. Select any figure to zoom.
+        </p>
+
+        <div class="figure-grid">
+          <figure class="figure-card">
+            <button type="button" class="figure-stage light-mat" aria-label="Expand figure: Twist-and-Pull Trigger Mechanism CAD">
+              <img src="../assets/images/zibi/zibi-trigger-cad.png" alt="Exploded CAD views of the ZibiTracker twist-and-pull safety cap activation trigger mechanism" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Twist-and-Pull Trigger CAD:</strong> (A) ZibiPen, (B) actuator ring with concentric protrusions, (C) switch access limiter preventing accidental power-off after activation, and (D) safety-cap enclosure seating the rocker switch.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <button type="button" class="figure-stage" aria-label="Expand figure: Passive Acoustic Horn Comparison">
+              <img src="../assets/images/zibi/zibi-horn.jpg" alt="Two 3D-printed passive acoustic horn geometries tested for speaker impedance matching" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Passive Acoustic Horn Bench Test:</strong> Tapered 3D-printed horns boosted spoken-alert SPL at 1 m from 60 dB (bare speaker) &rarr; 68 dB (compact) &rarr; <strong>74 dB SPL</strong> (+14 dB passive gain without added amplifier power draw).
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <button type="button" class="figure-stage" aria-label="Expand figure: Perspective View of ZibiTracker Antennas and Horn">
+              <img src="../assets/images/zibi/zibi-prototype-angle.jpg" alt="Perspective view of ZibiTracker exposing GPS ceramic patch antenna and acoustic horn mouth" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>RF &amp; Acoustic Enclosure Integration:</strong> Dedicated housing slots keep the GSM and GPS ceramic patch antennas unobstructed while channeling speaker output through the acoustic horn.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <button type="button" class="figure-stage light-mat" aria-label="Expand figure: Complete ZibiTracker Circuit Schematic">
+              <img src="../assets/images/zibi/zibi-schematic.png" alt="Full circuit schematic of ZibiTracker showing LT317 4.4V regulator, Arduino, GPS module, SIM800L GSM, and WTV020 audio player" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Complete Circuit Schematic:</strong> LT317 variable regulator (4.4 V, 2.2 A max) supplying 2 A GSM peaks alongside the 3.3 V MCU rail, UART-interfaced GPS &amp; SIM800L GSM modules, and WTV020 voice playback circuit.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Clinical Context & Biodesign Summary -->
+      <section class="case-block">
+        <h2>Clinical Context &amp; Biodesign / Regulatory Work</h2>
+        <p>
+          Developed with clinical advisor Prof. Michael Levin (UCT Division of Asthma &amp; Allergy), the hardware prototype was anchored in the Stanford Biodesign framework:
+        </p>
+        <div class="arch-grid">
+          <div class="arch-card">
+            <h3>Regulatory &amp; Quality Strategy</h3>
+            <ul>
+              <li>Mapped device classification pathways across <strong>FDA (Class II / 510(k) strategy)</strong>, <strong>EU CE Class I</strong>, and South African <strong>MCC Class A</strong>, framing early design controls around ISO 13485 Section 7.3.</li>
+              <li>Outlined non-interference verification (cadaver injection comparison) to confirm the accessory housing does not impede primary auto-injector delivery.</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <h3>IP &amp; Prior-Art Assessment</h3>
+            <ul>
+              <li>Analyzed 10 relevant prior-art patents (CPC A61M2205/18 &amp; /35) comparing standalone containers against phone-paired Bluetooth cases.</li>
+              <li>Submitted an Invention Disclosure Form (IDF) to UCT’s Research Contracts &amp; Innovation office.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <nav class="project-nav" aria-label="Project navigation">
+        <a href="cycling-emg.html">
+          <span class="nav-dir">&larr; Previous Case Study</span>
+          <span class="nav-title">Mobile Real-Time Cycling EMG</span>
+        </a>
+        <a href="lotis.html" class="next">
+          <span class="nav-dir">Back to Flagship &rarr;</span>
+          <span class="nav-title">LOTIS Wearable Optical Tomography</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ameen Bardien · New York, NY</span>
+      <div class="footer-links">
+        <a href="mailto:ameenbardien@gmail.com">ameenbardien@gmail.com</a>
+        <a href="https://www.linkedin.com/in/ameen-bardien" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=etAIcI8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://orcid.org/0000-0001-6253-5164" target="_blank" rel="noopener noreferrer">ORCID</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

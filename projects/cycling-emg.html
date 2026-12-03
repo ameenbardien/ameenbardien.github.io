@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile Real-Time EMG Biofeedback System for Cyclists | Ameen Bardien</title>
+  <meta name="description" content="Battery-powered 2-channel surface EMG analog front-end (AD620A, active DRL, 4.8-510 Hz Butterworth), magnetic crank encoder, and multi-threaded Android biofeedback app." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand" aria-label="Ameen Bardien Home">
+        <span class="brand-mark">AB</span>
+        <span>Ameen Bardien</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="../index.html#projects" class="active">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme"></button>
+        <a href="../assets/Ameen_Bardien_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta" style="padding: 9px 16px; font-size: 0.86rem;">View Résumé (PDF)</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="breadcrumb">&larr; Back to All Projects</a>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;">
+          <span class="badge badge-pub">Low-Noise Analog Front-End</span>
+          <span class="badge badge-dark">BSc Mechatronics Capstone · UCT (2016)</span>
+        </div>
+        <h1 class="case-title">Mobile Real-Time EMG Biofeedback System for Cyclists</h1>
+        <p class="case-subtitle">
+          A battery-powered 2-channel surface EMG (sEMG) and pedal-phase telemetry prototype streaming live %MVC muscle activation of antagonistic leg muscles (<em>Vastus Lateralis</em> &amp; <em>Biceps Femoris</em>) to an Android smartphone—and diagnosing how windowing geometry shapes physiological readout.
+        </p>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <div class="meta-cell-label">Pre-Amp CMRR</div>
+            <div class="meta-cell-val">93 dB min / 110 dB typ</div>
+          </div>
+          <div class="meta-cell">
+            <div class="meta-cell-label">Simulated Passband</div>
+            <div class="meta-cell-val">4.79 – 510.27 Hz (−3 dB)</div>
+          </div>
+          <div class="meta-cell">
+            <div class="meta-cell-label">Acquisition Rate</div>
+            <div class="meta-cell-val">1 kHz / ch (IOIO-OTG)</div>
+          </div>
+          <div class="meta-cell">
+            <div class="meta-cell-label">Power Architecture</div>
+            <div class="meta-cell-val">15 V Battery-Powered</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-layout">
+      <!-- TOP SECTION: Measurement Capture & Root-Cause Finding -->
+      <section class="case-block">
+        <h2>Measurement Verification &amp; Root-Cause Finding</h2>
+        <p>
+          Bench verification on an oscilloscope confirmed crisp alternating voluntary contraction bursts from <em>Biceps Femoris</em> (2.60 Vpp) and <em>Vastus Lateralis</em> (2.76 Vpp) centered cleanly around the 1.65 V ADC midpoint. In controlled stationary cycling trials across Balanced, Push-only, and Pull-only strategies, the live Android readout tracked both total recruitment shifts (highest in Balanced at 176.7% VL / 186.1% BF sum; lowest in Pull at 82.4% / 94.1%) and directional polarity flips (negative up-minus-down differential during Push-only at −13.3% VL / −10.8% BF, turning positive during Pull-only).
+        </p>
+
+        <div class="case-callout" style="background: var(--accent-soft); border-color: var(--border-accent);">
+          <strong style="color: var(--accent);">Key Measurement Insight (Why Half-Stroke Averaging Obscured Muscle Timing):</strong> Although <em>Vastus Lateralis</em> (VL) and <em>Biceps Femoris</em> (BF) are antagonistic muscles, both tracked with the same directional sign in the live display. Diagnosing the crank-angle biomechanics revealed the cause: VL fires roughly across <strong>270°–90°</strong> and BF across <strong>90°–270°</strong>, so splitting RMS integration into two 180° half-strokes (0°–180° vs. 180°–360°) caused both activation windows to straddle the 0°/180° boundary symmetrically. The four-switch encoder already supported <strong>90° bins</strong>, so I identified finer phase binning as the next test.
+        </div>
+
+        <div class="figure-grid">
+          <figure class="figure-card">
+            <button type="button" class="figure-stage" aria-label="Expand figure: Dual-Channel Bench sEMG Oscilloscope Capture">
+              <img src="../assets/images/emg/emg-scope.jpg" alt="OWON oscilloscope showing alternating dual-channel sEMG contraction bursts from Biceps Femoris and Vastus Lateralis" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Dual-Channel Bench sEMG Verification:</strong> Alternating voluntary contractions of <em>Biceps Femoris</em> (CH1 red, 2.60 Vpp, mean 1.56 V) and <em>Vastus Lateralis</em> (CH2 yellow, 2.76 Vpp, mean 1.68 V) cleanly centered around 1.65 V.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <button type="button" class="figure-stage light-mat" aria-label="Expand figure: Controlled Cycling Validation Plots">
+              <img src="../assets/images/emg/emg-results.png" alt="Six-panel experimental cycling validation plots showing live %MVC activation and upstroke minus downstroke differences across Balanced, Push, and Pull strategies" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Controlled Cycling Trials:</strong> Live %MVC RMS activation (left) and upstroke-minus-downstroke differentials (right) across Balanced, Push-only, and Pull-only strategies—showing the symmetric sign behavior traced back to 180° half-stroke windowing.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Signal Chain, Crank Encoder & Hardware -->
+      <section class="case-block">
+        <h2>Analog Front-End, Crank Encoder &amp; System Integration</h2>
+        <p>
+          Designed to fit a R1000 (~$70) student hardware budget, the system operated <strong>battery-powered during testing</strong> (15 V pack regulated to 10 V analog, 9 V IOIO supply, and buffered 5 V / 1.65 V virtual grounds) without mains connections during human-subject trials.
+        </p>
+
+        <div class="figure-grid single">
+          <figure class="figure-card">
+            <button type="button" class="figure-stage light-mat" aria-label="Expand figure: Analog Front-End Signal Chain Block Diagram">
+              <img src="../assets/images/emg/emg-afe-block.png" alt="High-level EMG analog front-end block diagram from bipolar electrodes and DRL through AD620, 5-500 Hz bandpass, adjustable gain, and level-shifting attenuator" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Analog Front-End Signal Chain:</strong> Bipolar Ag/AgCl electrodes (SENIAM placement) + shared active Driven Right Leg (TLC272) &rarr; AD620A instrumentation amp (G = 15) &rarr; cascaded 2nd-order Sallen-Key Butterworth 5–500 Hz bandpass &rarr; OP07 adjustable amplifier (10 &lt; G &lt; 1000 on 10 V rail) &rarr; 1/3 level-shifting attenuator mapping 5 V virtual ground to 1.65 V for the 0–3.3 V ADC.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="arch-grid">
+          <div class="arch-card">
+            <h3>01 / Custom Analog Front-End &amp; Power</h3>
+            <ul>
+              <li><strong>AD620A</strong> instrumentation amplifier (10 G&Omega; || 2 pF input impedance, 93–110 dB CMRR at G = 15) paired with a TLC272 active DRL loop and shielded leads from a thigh-worn pre-amp enclosure.</li>
+              <li>Battery-powered during testing via a 15 V cell pack regulated to 10 V (LM317 analog rail) and 9 V (L7809CV IOIO supply) to avoid mains coupling and prevent rail clipping ahead of the 3.3 V ADC.</li>
+            </ul>
+          </div>
+
+          <div class="arch-card">
+            <h3>02 / Crank Encoder &amp; Multi-Threaded Android DSP</h3>
+            <ul>
+              <li><strong>CNC-milled aluminum</strong> bottom-bracket sensor disk housing four 3D-printed ABS Reed-switch mounts at 0°, 90°, 180°, and 270°, triggered by a crank-mounted neodymium magnet.</li>
+              <li><strong>3-thread Java Android app</strong> (Sony Xperia Z3 via USB OTG &amp; IOIO-OTG at 1 kHz/ch) guiding 10 s isometric MVC calibration, polling crank switches, and computing 6-revolution rolling %MVC RMS activation.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="figure-grid">
+          <figure class="figure-card">
+            <button type="button" class="figure-stage light-mat" aria-label="Expand figure: LTspice Cascaded Filter Bode Plot">
+              <img src="../assets/images/emg/emg-bode.png" alt="LTspice Bode plot of cascaded Sallen-Key Butterworth bandpass filter with cursors at 4.79 Hz and 510.27 Hz" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>LTspice Filter Verification:</strong> Cascaded 2nd-order unity-gain Sallen-Key Butterworth response confirming −3 dB cutoffs at 4.79 Hz and 510.27 Hz (505.49 Hz bandwidth).
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <button type="button" class="figure-stage" aria-label="Expand figure: Electronic Hardware Interconnect">
+              <img src="../assets/images/emg/emg-hardware.jpg" alt="Hand-soldered dual-channel EMG electronics, IOIO-OTG board with custom Molex shield, and Sony Xperia Z3 smartphone" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Benchtop Hardware Interconnect:</strong> Hand-soldered dual-channel filter/gain board, compact thigh-mounted pre-amp board, IOIO-OTG DAQ with custom Molex shield, and USB-OTG host smartphone.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <button type="button" class="figure-stage" aria-label="Expand figure: Integrated Bicycle Prototype">
+              <img src="../assets/images/emg/emg-bike.jpg" alt="Complete EMG biofeedback prototype mounted on a Raleigh RC4500 road bicycle in a Tacx stationary trainer" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Integrated Bicycle Prototype:</strong> Raleigh RC4500 road bike in a Tacx stationary trainer fitted with 3D-printed ABS handlebar smartphone mount, frame electronics enclosure, and bottom-bracket magnetic crank encoder.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <button type="button" class="figure-stage" aria-label="Expand figure: SolidWorks Crank Encoder Disk">
+              <img src="../assets/images/emg/emg-crank-cad.jpg" alt="SolidWorks render of milled aluminum 4-quadrant crank sensor disk with ABS Reed-switch housings" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>SolidWorks Crank Encoder Assembly:</strong> Milled aluminum mounting disk fixed to the bottom bracket with 3D-printed ABS Reed-switch enclosures positioned every 90°.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <nav class="project-nav" aria-label="Project navigation">
+        <a href="sath-prosthesis.html">
+          <span class="nav-dir">&larr; Previous Case Study</span>
+          <span class="nav-title">Self-Actuated Tenim Hand (SATH)</span>
+        </a>
+        <a href="zibitracker.html" class="next">
+          <span class="nav-dir">Next Case Study &rarr;</span>
+          <span class="nav-title">ZibiTracker AAI Geolocator</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ameen Bardien · New York, NY</span>
+      <div class="footer-links">
+        <a href="mailto:ameenbardien@gmail.com">ameenbardien@gmail.com</a>
+        <a href="https://www.linkedin.com/in/ameen-bardien" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=etAIcI8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://orcid.org/0000-0001-6253-5164" target="_blank" rel="noopener noreferrer">ORCID</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [12 0 R 14 0 R] /Count 2 >>
+endobj
+5 0 obj
+<< /Length 9018 >>
+stream
+BT /F2 18.50 Tf 0.059 0.463 0.431 rg 1 0 0 1 42.00 752.00 Tm (AMEEN BARDIEN) Tj ET
+BT /F2 10.00 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 736.50 Tm (Hardware Research Engineer  |  Wearable Sensing, Biomedical Optics & Mechatronics) Tj ET
+BT /F1 9.00 Tf 0.280 0.340 0.420 rg 1 0 0 1 42.00 723.70 Tm (NYU Biomedical Engineering PhD Candidate ∑ Expected December 2026) Tj ET
+BT /F1 8.60 Tf 0.059 0.463 0.431 rg 1 0 0 1 42.00 710.90 Tm (ameenbardien@gmail.com) Tj ET
+BT /F1 8.60 Tf 0.280 0.340 0.420 rg 1 0 0 1 144.88 710.90 Tm (  ∑  New York, NY  ∑  ) Tj ET
+BT /F1 8.60 Tf 0.059 0.463 0.431 rg 1 0 0 1 222.79 710.90 Tm (linkedin.com/in/ameen-bardien) Tj ET
+BT /F1 8.60 Tf 0.280 0.340 0.420 rg 1 0 0 1 339.89 710.90 Tm (  ∑  ) Tj ET
+BT /F1 8.60 Tf 0.059 0.463 0.431 rg 1 0 0 1 351.84 710.90 Tm (ORCID) Tj ET
+BT /F1 8.60 Tf 0.280 0.340 0.420 rg 1 0 0 1 379.55 710.90 Tm (  ∑  ) Tj ET
+BT /F1 8.60 Tf 0.059 0.463 0.431 rg 1 0 0 1 391.50 710.90 Tm (jointlymedical.com) Tj ET
+1.40 w 0.059 0.463 0.431 RG 42.00 703.90 m 570.00 703.90 l S
+BT /F2 9.50 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 688.90 Tm (TECHNICAL SKILLS) Tj ET
+0.80 w 0.760 0.810 0.860 RG 42.00 684.90 m 570.00 684.90 l S
+BT /F2 8.90 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 672.90 Tm (Sensor Hardware, Optics & PCBs: ) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 197.67 672.90 Tm (Altium Designer \(multilayer rigid, flex, and rigid-flex PCBs\), optical analog front-ends) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 660.70 Tm (\(MAXM86161\), low-noise biosignal circuits \(AD620, driven-right-leg\), custom strain gauges & closed-loop force sensing, LTspice) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 648.50 Tm (simulation, board bring-up & hot-air rework, SNR/noise characterization.) Tj ET
+BT /F2 8.90 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 634.10 Tm (Embedded Systems, DSP & Modeling: ) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 216.36 634.10 Tm (Embedded C/C++, ARM Cortex-M \(nRF52840\), interrupt-driven microcontroller firmware,) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 621.90 Tm (synchronized multi-sensor acquisition, I≤C, SPI, UART, USB, BLE, MATLAB & App Designer, Python, Kotlin \(Wear OS\), Java) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 609.70 Tm (\(Android\), near-infrared spectroscopy \(NIRS\) & optical sensitivity mapping, GENECIS workflow.) Tj ET
+BT /F2 8.90 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 595.30 Tm (Mechatronics, Prototyping & Validation: ) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 219.65 595.30 Tm (SolidWorks, Autodesk Inventor, ergonomic hand/finger wearable fixtures, FDM/SLA 3D) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 583.10 Tm (printing, CNC machining, custom electromechanical actuators, oscilloscopes, logic analyzers, ISO 13485 & FMEA, benchtop,) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 570.90 Tm (cadaver, and IRB human-subject validation.) Tj ET
+BT /F2 9.50 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 549.50 Tm (WORK EXPERIENCE) Tj ET
+0.80 w 0.760 0.810 0.860 RG 42.00 545.50 m 570.00 545.50 l S
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 533.50 Tm (Doctoral Researcher) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 137.67 533.50 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 150.57 533.50 Tm (Clinical Biophotonics Laboratory, NYU) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 445.72 533.50 Tm (2021 ñ Present  ∑  New York, NY) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 520.50 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 520.50 Tm (Led probe and board hardware engineering of LOTIS across multiple generationsóowning Altium multilayer rigid-PCB and flexible) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 508.40 Tm (printed circuit \(FPC\) layout, benchtop bring-up, 3D-printed ergonomic fixation, and IRB human-subject clinical measurements.) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 494.70 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 494.70 Tm (Diagnosed mechanical fatigue failures in monolithic rigid-flex probes and redesigned them into modular replaceable PCB sensor) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 482.60 Tm (nodes bridged by FPC bands for varied finger and joint geometries.) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 468.90 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 468.90 Tm (Integrated MAXM86161 optical front-ends with on-module 19-bit digitization and ambient/digital noise cancellation, raising clinical) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 456.80 Tm (optical SNR from 7ñ28 dB \(17 dB mean\) on the predecessor platform to 18ñ46 dB \(23 dB mean\).) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 443.10 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 443.10 Tm (Wrote interrupt-driven C firmware on an ARM Cortex-M4F SoC \(nRF52840\) acquiring 384 measurements per frame at 1.25 Hz) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 431.00 Tm (across three fingers simultaneously \(USB used for patient measurements; BLE wireless streaming validated on the benchtop\).) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 417.30 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 417.30 Tm (Built host acquisition software and MATLAB optical sensitivity characterization tools; processed dissertation clinical datasets using) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 405.20 Tm (the labís established GENECIS reconstruction pipeline \(collaborator Lara Pinar developed the real-time multispectral DCT) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 393.10 Tm (reconstruction algorithm\).) Tj ET
+BT /F2 8.55 Tf 0.060 0.090 0.160 rg 1 0 0 1 53.00 379.40 Tm (Published Paper: ) Tj ET
+BT /F1 8.55 Tf 0.160 0.200 0.260 rg 1 0 0 1 127.91 379.40 Tm (M. A. Bardien \(co-first author\), L. Pinar, A. Marone, et al. ) Tj ET
+BT /F3 8.55 Tf 0.059 0.463 0.431 rg 1 0 0 1 344.12 379.40 Tm (LOTIS for Lupus Arthritis. Biosensors 16\(4\), 184 \(2026\).) Tj ET
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 363.90 Tm (Technical Lead & Co-Founder) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 181.18 363.90 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 194.08 363.90 Tm (Jointly Medical) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 429.95 363.90 Tm (Oct 2025 ñ Present  ∑  New York, NY) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 350.90 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 350.90 Tm (Co-founded an NYU spinout to translate the LOTIS wearable optical sensing platform out of the lab; defined system architecture,) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 338.80 Tm (electrical/firmware priorities, and clinical reliability trade-offs. Finalist out of 196 ventures in the NYU Entrepreneurs Challenge.) Tj ET
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 322.10 Tm (Lead Engineer, Ventilator Project) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 195.11 322.10 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 208.01 322.10 Tm (merSETA \(Hosted at UCT\)) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 420.37 322.10 Tm (Jan 2021 ñ Jul 2021  ∑  Cape Town, SA) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 309.10 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 309.10 Tm (Led the multidisciplinary hardware engineering team and coordinated prototype manufacturing with industry partners; executed) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 297.00 Tm (formal hardware verification protocols, system testing, and regulatory documentation.) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 283.30 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 283.30 Tm (Selected component suppliers with required ISO certifications, reviewed OEM specifications, and oversaw vendor integration prior) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 271.20 Tm (to procurement.) Tj ET
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 254.50 Tm (Research Assistant) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 131.88 254.50 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 144.78 254.50 Tm (Medical Devices Lab, University of Cape Town) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 416.06 254.50 Tm (Jun 2016 ñ Aug 2021  ∑  Cape Town, SA) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 241.50 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 241.50 Tm (Designed and fabricated the Laxmeter electromechanical load applicator for knee stress radiography, instrumented with custom) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 229.40 Tm (strain gauges for closed-loop force-feedback sensing and load calibration; executed benchtop and cadaver verification trials for) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 217.30 Tm (technology transfer.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42.00 708.90 144.88 719.50] /Border [0 0 0] /A << /S /URI /URI (mailto:ameenbardien@gmail.com) >> >>
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [222.79 708.90 339.89 719.50] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/ameen-bardien) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [351.84 708.90 379.55 719.50] /Border [0 0 0] /A << /S /URI /URI (https://orcid.org/0000-0001-6253-5164) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [391.50 708.90 461.75 719.50] /Border [0 0 0] /A << /S /URI /URI (https://jointlymedical.com/) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [344.12 377.40 556.06 387.95] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.3390/bios16040184) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [194.08 361.90 262.49 373.30] /Border [0 0 0] /A << /S /URI /URI (https://jointlymedical.com/) >> >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R /Annots [6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R] >>
+endobj
+13 0 obj
+<< /Length 9840 >>
+stream
+BT /F2 9.50 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 745.00 Tm (EDUCATION) Tj ET
+0.80 w 0.760 0.810 0.860 RG 42.00 741.00 m 570.00 741.00 l S
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 729.00 Tm (PhD Candidate in Biomedical Engineering) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 236.27 729.00 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 249.17 729.00 Tm (New York University \(Tandon\)) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 470.58 729.00 Tm (Expected December 2026) Tj ET
+BT /F1 8.55 Tf 0.280 0.340 0.420 rg 1 0 0 1 42.00 716.00 Tm (Dissertation: An Optical Tomography Imaging System for the Assessment of Musculoskeletal Conditions in Finger Joints. Advisor: Prof.) Tj ET
+BT /F1 8.55 Tf 0.280 0.340 0.420 rg 1 0 0 1 42.00 704.40 Tm (Andreas Hielscher.) Tj ET
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 688.30 Tm (MSc in Biomedical Engineering) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 186.39 688.30 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 199.28 688.30 Tm (University of Cape Town) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 550.87 688.30 Tm (2020) Tj ET
+BT /F1 8.55 Tf 0.280 0.340 0.420 rg 1 0 0 1 42.00 675.30 Tm (Recipient of the National Research Foundation \(NRF\) Scarce Skills Fellowship.) Tj ET
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 660.80 Tm (BSc in Mechatronic Engineering) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 190.45 660.80 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 203.35 660.80 Tm (University of Cape Town) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 550.87 660.80 Tm (2016) Tj ET
+BT /F2 9.50 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 638.80 Tm (PATENT APPLICATION & SELECTED PUBLICATIONS) Tj ET
+0.80 w 0.760 0.810 0.860 RG 42.00 634.80 m 570.00 634.80 l S
+BT /F2 8.90 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 622.80 Tm (U.S. Provisional Patent Application: ) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 202.63 622.80 Tm (Co-inventor, Modular Optical Imaging System for Monitoring of Joint Health. Filed December) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 610.60 Tm (2025; non-provisional application in preparation.) Tj ET
+BT /F2 8.90 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 596.20 Tm (Biosensors \(2026\): ) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 130.15 596.20 Tm (M. A. Bardien \(co-first author\), L. Pinar, A. Marone, A. Nordmann-Gomes, L. Khalili, S. Suh, S. H. Kim, A. D.) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 584.00 Tm (Askanase, and A. H. Hielscher. Patient-Friendly Real-Time Optical Tomographic Imaging System \(LOTIS\) for Lupus Arthritis.) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 571.80 Tm (Biosensors, 16\(4\), 184 \(DOI: 10.3390/bios16040184\).) Tj ET
+BT /F2 8.90 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 557.40 Tm (Optica Biophotonics Congress \(2026\): ) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 214.16 557.40 Tm (M. A. Bardien, L. Pinar, A. Marone, et al. Treatment Monitoring in the Joint Manifestations) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 545.20 Tm (of Systemic Lupus Erythematosus using Diffuse Optical Tomography, April 2026.) Tj ET
+BT /F2 8.90 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 530.80 Tm (SPIE Optical Diagnostics & Sensing XXV \(2025\): ) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 261.38 530.80 Tm (M. A. Bardien, A. Marone, L. Khalili, et al. Assessing inflammation in the) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 518.60 Tm (proximal interphalangeal joints of systemic lupus erythematosus patients with a flexible optical imaging system, March 2025.) Tj ET
+BT /F2 8.90 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 504.20 Tm (ASME Design of Medical Devices \(2021\): ) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 228.42 504.20 Tm (M. A. Bardien and S. Sivarasu. The Self Actuated Tenim Hand: The Conversion of a) Tj ET
+BT /F1 8.90 Tf 0.180 0.220 0.280 rg 1 0 0 1 42.00 492.00 Tm (Body-Driven Prosthesis to an Electromechanically Actuated Device. Proceedings of ASME BIOMED 2021.) Tj ET
+BT /F2 9.50 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 470.60 Tm (SELECTED ENGINEERING PROJECTS) Tj ET
+0.80 w 0.760 0.810 0.860 RG 42.00 466.60 m 570.00 466.60 l S
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 454.60 Tm (Self-Actuated Tenim Hand \(SATH\)) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 202.04 454.60 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 214.93 454.60 Tm (MSc Research, University of Cape Town) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 522.18 454.60 Tm (2017 ñ 2020) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 441.60 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 441.60 Tm (Diagnosed non-anthropomorphic baseline closure that pushed cylindrical objects out of the grasp; retuned joint springs, clearances,) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 429.50 Tm (and ROM, added a 180∞ 3-position locking wrist, and built a custom 280 N self-locking lead-screw linear actuator \(307.5:1) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 417.40 Tm (reduction\) with hardware-interlocked limit switches.) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 403.70 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 403.70 Tm (Benchmarked across 26 AHAP tasks, scoring 75% Overall GAS and 79% Grasping \(vs. 68% on multi-articulating KIT Prosthetic) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 391.60 Tm (Hand P2\) while isolating palmar surface slip during maintaining trials.) Tj ET
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 374.90 Tm (Mobile Real-Time EMG Biofeedback System for Cyclists) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 302.33 374.90 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 315.23 374.90 Tm (BSc Capstone, University of Cape Town) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 550.87 374.90 Tm (2016) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 361.90 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 361.90 Tm (Built a battery-powered 2-channel surface EMG analog front-end \(AD620A, active DRL, LTspice-verified 4.8ñ510 Hz Sallen-Key) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 349.80 Tm (Butterworth filter\), CNC-milled aluminum 4-quadrant magnetic crank encoder, and 3-thread Java Android app streaming 1 kHz live) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 337.70 Tm (%MVC activation.) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 324.00 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 324.00 Tm (Diagnosed why 180∞ half-stroke averaging obscured the phase offset between Vastus Lateralis and Biceps Femoris; the 4-switch) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 311.90 Tm (encoder already supported 90∞ bins, identifying finer phase binning as the next test.) Tj ET
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 295.20 Tm (Wrist PPG Acquisition App) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 165.51 295.20 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 178.40 295.20 Tm (Samsung Galaxy Watch4) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 550.87 295.20 Tm (2026) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 282.20 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 282.20 Tm (Developed a Wear OS Kotlin application interfacing directly with the Samsung Health Sensor SDK to stream and timestamp-log raw) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 270.10 Tm (green, red, and infrared PPG channels to CSV for offline hardware evaluation.) Tj ET
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 253.40 Tm (ZibiTracker ñ Emergency Geolocator for Adrenaline Auto-Injectors) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 347.59 253.40 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 360.49 253.40 Tm (UCT Medical Device Design) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 550.87 253.40 Tm (2017) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 240.40 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 240.40 Tm (Built and field-tested a standalone GPS/GSM and spoken-alert attachment with a 3D-printed passive acoustic horn \(+14 dB gain to) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 228.30 Tm (74 dB SPL\), verifying 23ñ26 s initial SMS alerts and 7ñ16 m outdoor GPS fixes across four sites while documenting indoor GPS) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 216.20 Tm (limits via FMEA.) Tj ET
+BT /F2 9.50 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 195.50 Tm (TEACHING & LEADERSHIP) Tj ET
+0.80 w 0.760 0.810 0.860 RG 42.00 191.50 m 570.00 191.50 l S
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 179.50 Tm (Physics & Control Systems Teaching Assistant) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 258.29 179.50 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 271.18 179.50 Tm (University of Cape Town) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 522.18 179.50 Tm (2017 ñ 2021) Tj ET
+BT /F2 9.40 Tf 0.060 0.090 0.160 rg 1 0 0 1 42.00 164.00 Tm (Winner, IARU Design-Thinking Challenge) Tj ET
+BT /F1 9.40 Tf 0.550 0.600 0.660 rg 1 0 0 1 233.92 164.00 Tm (  |  ) Tj ET
+BT /F2 9.40 Tf 0.059 0.463 0.431 rg 1 0 0 1 246.82 164.00 Tm (International Alliance of Research Universities) Tj ET
+BT /F1 8.60 Tf 0.300 0.360 0.440 rg 1 0 0 1 550.87 164.00 Tm (2020) Tj ET
+BT /F2 8.85 Tf 0.059 0.463 0.431 rg 1 0 0 1 44.00 151.00 Tm (ï) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 151.00 Tm (Collaborated on an interdisciplinary team to design a technology-assisted mental health solution for older adults at the IARU Ageing,) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.260 rg 1 0 0 1 53.00 138.90 Tm (Longevity & Health Conference.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000319 00000 n 
+0000000384 00000 n 
+0000009454 00000 n 
+0000009608 00000 n 
+0000009775 00000 n 
+0000009938 00000 n 
+0000010091 00000 n 
+0000010254 00000 n 
+0000010408 00000 n 
+0000010603 00000 n 
+0000020496 00000 n 
+0000020644 00000 n 
+trailer
+<< /Size 16 /Root 15 0 R >>
+startxref
+20694
+%%EOF

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self-Actuated Tenim Hand (SATH) | Ameen Bardien</title>
+  <meta name="description" content="SATH: 3D-printed electromechanical prosthetic hand with custom 307.5:1 geared lead-screw 280 N actuator, 3-position locking wrist, and 75% AHAP grasp score." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand" aria-label="Ameen Bardien Home">
+        <span class="brand-mark">AB</span>
+        <span>Ameen Bardien</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="../index.html#projects" class="active">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme"></button>
+        <a href="../assets/Ameen_Bardien_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta" style="padding: 9px 16px; font-size: 0.86rem;">View Résumé (PDF)</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="breadcrumb">&larr; Back to All Projects</a>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;">
+          <span class="badge badge-pub">ASME DMD 2021</span>
+          <span class="badge badge-dark">MSc Thesis · UCT</span>
+          <span class="badge badge-dark">NRF Scarce Skills Fellow</span>
+        </div>
+        <h1 class="case-title">Self-Actuated Tenim Hand (SATH) — Electromechanical Prosthesis</h1>
+        <p class="case-subtitle">
+          Diagnosing why a baseline 3D-printed underactuated hand pushed objects out of its grasp, re-engineering its joint kinematics, wrist, and custom 280 N linear drivetrain, and benchmarking both gains and remaining slip limits across 26 AHAP tasks.
+        </p>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <div class="meta-cell-label">Overall AHAP Score</div>
+            <div class="meta-cell-val">75% GAS (79% Grasping)</div>
+          </div>
+          <div class="meta-cell">
+            <div class="meta-cell-label">Actuator Capacity</div>
+            <div class="meta-cell-val">280 N · 307.5:1 Reduction</div>
+          </div>
+          <div class="meta-cell">
+            <div class="meta-cell-label">Trigger Force</div>
+            <div class="meta-cell-val">1.57 N (160 gf) Dual-Rocker</div>
+          </div>
+          <div class="meta-cell">
+            <div class="meta-cell-label">Wrist Kinematics</div>
+            <div class="meta-cell-val">180° · 3 Locked Positions</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-layout">
+      <!-- TOP SECTION: Diagnosis -> Redesign -> Validation & Remaining Trade-Offs -->
+      <section class="case-block">
+        <h2>Engineering Loop: Failure Diagnosis, Kinematic Redesign &amp; AHAP Validation</h2>
+        <p>
+          In lower- and middle-income settings, multi-articulating myoelectric hands remain financially out of reach (R300k–R1M), while conventional body-driven harnesses see steep abandonment due to high shoulder exertion and sound-limb overuse. Replicating the baseline 3D-printed body-driven Tenim Hand exposed a critical failure mode: <strong>distal (DIP) joints closed before PIP/MCP joints, actively pushing cylindrical objects out of the grasp</strong>, compounded by a flat palm, an 18 mm fingertip-to-palm gap at full flexion, no wrist rotation, and no tendon re-tensioning.
+        </p>
+
+        <div class="arch-grid">
+          <div class="arch-card">
+            <h3>What I Changed in the Hand &amp; Drivetrain</h3>
+            <ul>
+              <li><strong>Closing Trajectory &amp; ROM:</strong> Reduced MCP/PIP torsion spring stiffnesses and widened phalanx–pin clearances to restore natural enveloping closure; redesigned joint stops and lengthened the internal linear rail by +20 mm to eliminate the 18 mm palm gap.</li>
+              <li><strong>Usability &amp; Wrist:</strong> Added a concave cupped palm, screwdriver-wound distal tendon-tuning reels locked with grub screws, and a one-handed 180° 3-position locking wrist.</li>
+              <li><strong>Low-Force Actuation:</strong> Replaced shoulder-harness pull force with a self-locking 280 N forearm lead-screw actuator triggered by a 1.57 N underarm rocker switch.</li>
+            </ul>
+          </div>
+
+          <div class="arch-card">
+            <h3>AHAP Benchmark &amp; Where Grip Still Struggled</h3>
+            <ul>
+              <li><strong>Grasping (+11 pts vs. KIT2):</strong> Across 26 tasks (25 objects, 3&times; each), single-actuator SATH reached <strong>75% Overall GAS</strong> and <strong>79% Grasping Score</strong>—beating the multi-articulating KIT Prosthetic Hand P2 (68% grasping) in Platform (100%), Spherical (97%), Hook (89%), and Lateral Pinch (83%).</li>
+              <li><strong>Grip retention (69% vs. 91%):</strong> When flipped palm-down, rigid 3D-printed plastic phalanges allowed slip on smooth/heavy objects (e.g., tuna can, metal skillet, coffee can) and a 10 mm washer failed direct thumb-to-index pulp opposition—pinpointing compliant palmar friction pads and thumb-tip alignment as the clear next iteration.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="figure-grid">
+          <figure class="figure-card">
+            <button type="button" class="figure-stage light-mat" aria-label="Expand figure: AHAP Partial GAS Benchmark Comparison">
+              <img src="../assets/images/sath/sath-ahap-chart.png" alt="Horizontal grouped bar chart comparing SATH vs KIT Prosthetic Hand P2 across Overall GAS and all 10 AHAP grasp categories" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>AHAP Benchmark vs. KIT Prosthetic Hand P2:</strong> SATH scored &ge;75% on 5 of 8 grasp types and 100% on both non-grasping tasks despite using only a single actuator, while isolating surface-friction slip during palm-down Maintaining trials.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <button type="button" class="figure-stage" aria-label="Expand figure: Physical 3D-Printed SATH Prototype">
+              <img src="../assets/images/sath/sath-prototype-all.jpg" alt="Physical 3D-printed SATH prosthesis showing bypass validation mount, exposed internal linear actuator and electronics, and system worn on arm" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Physical 3D-Printed Prototype:</strong> (A) Bypass validation rig and underarm trigger, (B) exposed forearm housing revealing gearmotor, lead screw, and electronics, and (C) worn system during pre-clinical AHAP evaluation.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Mechanical & Electrical Subsystems -->
+      <section class="case-block">
+        <h2>Actuator, Wrist &amp; Electrical Architecture</h2>
+        <p>Select any CAD render or schematic to inspect full detail.</p>
+
+        <div class="figure-grid">
+          <figure class="figure-card span-2">
+            <button type="button" class="figure-stage light-mat" aria-label="Expand figure: Custom 280 N Linear Actuator CAD">
+              <img src="../assets/images/sath/sath-actuator-cad.png" alt="Annotated CAD side view and cutaway cross-section of custom geared lead-screw linear actuator" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Custom 280 N Linear Actuator:</strong> High-torque DAGU Wild Thumper 75:1 DC gearmotor coupled through a custom coprime 10T/41T (4.1:1) spur gear stage (307.5:1 total reduction) driving a Ø8 mm hardened stainless lead screw and brass nut supported by dual radial bearings and bounded by D2F-F travel-limit switches.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <button type="button" class="figure-stage light-mat" aria-label="Expand figure: Full SATH CAD Assembly and Cutaways">
+              <img src="../assets/images/sath/sath-cad-assembly.png" alt="Full CAD assembly of SATH alongside longitudinal section views in full extension and full flexion" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>System CAD &amp; Actuation Stroke:</strong> (A) Complete SATH exterior, (B) forearm housing cutaway at full extension, and (C) full flexion showing lead-screw translation driving the internal differential lever carriage.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <button type="button" class="figure-stage light-mat" aria-label="Expand figure: 1-DOF Locking Wrist CAD">
+              <img src="../assets/images/sath/sath-wrist-cad.png" alt="Exploded CAD assembly of the 1-DOF 3-position spring-loaded locking wrist mechanism" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>1-DOF Adjustable Locking Wrist:</strong> Spring-loaded latch engaging a 3-slot cylinder at 90° increments (Pronated, Neutral, Supinated) with an internal boss-and-groove stop preventing cable over-rotation.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-card span-2">
+            <button type="button" class="figure-stage light-mat" aria-label="Expand figure: SATH Electrical Circuit Schematic">
+              <img src="../assets/images/sath/sath-schematic.png" alt="Complete electrical circuit schematic of SATH showing Arduino Nano, Monster Moto VNH2SP30 H-bridge, 7.4V Li-ion battery, and hardware-interlocked limit switches" />
+              <span class="zoom-hint">Click to zoom</span>
+            </button>
+            <figcaption>
+              <strong>Electrical Architecture &amp; Hardware Safety Interlock:</strong> Arduino Nano + VNH2SP30 H-bridge motor driver powered by a 7.4 V (2600 mAh) Li-ion pack via a 1.1 V protection/drop diode. Direction lines (D7/D8 &rarr; INA/INB) route directly through the NC/NO contacts of the limit switches to enforce hardware end-of-travel cutoff while preserving reversal.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="spec-table-wrap">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Subsystem / Metric</th>
+                <th>Design Value / Measured Outcome</th>
+                <th>Engineering Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Linear Pull Force</td>
+                <td>280 N rated (passive self-locking)</td>
+                <td>Sized via Shigley power-screw raising torque (<em>T</em><sub>R</sub> &approx; 2,860 N&middot;mm)</td>
+              </tr>
+              <tr>
+                <td>Drivetrain &amp; Lead Screw</td>
+                <td>307.5:1 total (75:1 DC + 4.1:1 10T/41T spur)</td>
+                <td>Ø8 mm hardened stainless lead screw (2 mm pitch / 8 mm lead) + brass nut</td>
+              </tr>
+              <tr>
+                <td>Electronics &amp; Power</td>
+                <td>Arduino Nano + VNH2SP30 · 7.4 V 2600 mAh</td>
+                <td>3.62 A max load vs 5 A battery discharge; hardware-interlocked D2F-F limits</td>
+              </tr>
+              <tr>
+                <td>AHAP Overall GAS</td>
+                <td>75% (114 / 153 pts)</td>
+                <td>Comparable to multi-actuator KIT Prosthetic Hand P2 (79%)</td>
+              </tr>
+              <tr>
+                <td>AHAP Grasping / Maintaining</td>
+                <td>79% Grasping / 69% Maintaining</td>
+                <td>+11 pts over KIT2 on Grasping (68%); slip on smooth objects isolated to rigid surfaces</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <nav class="project-nav" aria-label="Project navigation">
+        <a href="lotis.html">
+          <span class="nav-dir">&larr; Previous Case Study</span>
+          <span class="nav-title">LOTIS Wearable Optical Tomography</span>
+        </a>
+        <a href="cycling-emg.html" class="next">
+          <span class="nav-dir">Next Case Study &rarr;</span>
+          <span class="nav-title">Mobile Real-Time Cycling EMG</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ameen Bardien · New York, NY</span>
+      <div class="footer-links">
+        <a href="mailto:ameenbardien@gmail.com">ameenbardien@gmail.com</a>
+        <a href="https://www.linkedin.com/in/ameen-bardien" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=etAIcI8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://orcid.org/0000-0001-6253-5164" target="_blank" rel="noopener noreferrer">ORCID</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

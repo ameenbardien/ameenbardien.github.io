@@ -1,0 +1,6 @@
+# Keep private source PDFs, unpublished PhD thesis, and personal resumes out of Git / GitHub Pages
+Resources/
+*.pdf
+!assets/Ameen_Bardien_Resume.pdf
+.DS_Store
+Thumbs.db

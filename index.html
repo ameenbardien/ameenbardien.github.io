@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ameen Bardien — Hardware, Wearable Sensing &amp; Biomedical R&amp;D Engineer</title>
+  <meta name="description" content="Portfolio of Ameen Bardien, NYU Biomedical Engineering PhD Candidate building wearable sensors, multilayer PCBs, embedded firmware, mechatronics, and clinical hardware systems." />
+  <meta property="og:title" content="Ameen Bardien — Hardware &amp; Wearable Sensing Engineer" />
+  <meta property="og:description" content="Wearable sensing hardware &amp; biomedical R&amp;D portfolio: LOTIS optical tomography, SATH prosthetic hand, mobile cycling sEMG, and ZibiTracker." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ameenbardien.github.io/" />
+  <meta property="og:image" content="https://ameenbardien.github.io/assets/images/lotis/lotis-insitu.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Ameen Bardien Home">
+        <span class="brand-mark">AB</span>
+        <span>Ameen Bardien</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme"></button>
+        <a href="assets/Ameen_Bardien_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta" style="padding: 9px 16px; font-size: 0.86rem;">View Résumé (PDF)</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>NYU Biomedical Engineering PhD Candidate · New York, NY</span>
+            </div>
+
+            <h1>Ameen Bardien</h1>
+            <p class="hero-role">Hardware Research Engineer · Wearable Sensing, Optics &amp; Mechatronics</p>
+            <p class="hero-summary">
+              I build wearable sensors and the hardware and software that turn their signals into measurements. During my PhD at NYU, I led the hardware engineering of LOTIS, a near-infrared imaging system used to study finger-joint inflammation in people with lupus.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#projects" class="btn btn-primary">
+                <span>Explore Projects</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="assets/Ameen_Bardien_Resume.pdf" download="Ameen_Bardien_Resume.pdf" class="btn btn-secondary">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Download Résumé (PDF)</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Hardware Showcase Visuals -->
+          <div class="hero-showcase">
+            <a href="projects/lotis.html" class="showcase-card">
+              <div class="showcase-media">
+                <img src="assets/images/lotis/lotis-insitu.jpg" alt="LOTIS modular optical tomography probes worn simultaneously on three fingers and connected to a compact control unit" />
+              </div>
+              <div class="showcase-caption">
+                <div>
+                  <strong>LOTIS Multi-Finger Optical Imaging</strong>
+                  <span>3-finger rigid-PCB + FPC wearable array · MAXM86161 · nRF52840</span>
+                </div>
+                <span class="mono" style="color: var(--accent); font-size: 0.82rem; white-space: nowrap; flex-shrink: 0;">View &rarr;</span>
+              </div>
+            </a>
+
+            <div class="showcase-mini-row">
+              <a href="projects/sath-prosthesis.html" class="mini-hardware-card">
+                <div class="mini-thumb" style="background: #ffffff; padding: 6px;">
+                  <img src="assets/images/sath/sath-actuator-cad.png" alt="Custom geared lead-screw linear actuator CAD cross-section for SATH prosthetic hand" style="object-fit: contain;" />
+                </div>
+                <div class="mini-meta">
+                  <strong>SATH Prosthetic Hand</strong>
+                  <span>280 N Actuator · 75% AHAP</span>
+                </div>
+              </a>
+
+              <a href="projects/cycling-emg.html" class="mini-hardware-card">
+                <div class="mini-thumb">
+                  <img src="assets/images/emg/emg-scope.jpg" alt="Dual-channel surface EMG contraction waveforms on oscilloscope" />
+                </div>
+                <div class="mini-meta">
+                  <strong>Mobile Cycling sEMG</strong>
+                  <span>Dual-Channel AFE · 1 kHz Live</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Headline Engineering Proof Strip -->
+        <div class="metrics-strip">
+          <div class="metric-card">
+            <div class="metric-value">18–46 <span>dB</span></div>
+            <div class="metric-label">Clinical optical SNR on LOTIS (mean 17 &rarr; 23 dB vs. 7–28 dB predecessor)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">384 <span>meas / frame</span></div>
+            <div class="metric-label">3 fingers simultaneously at 1.25 Hz (USB in clinic; BLE benchtop-validated)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">75% <span>GAS</span></div>
+            <div class="metric-label">Overall AHAP grasp score (79% grasping) on single-actuator SATH hand</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">Provisional <span>App.</span></div>
+            <div class="metric-label">Co-inventor on a U.S. provisional patent application + 4 peer-reviewed papers</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section section-border">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="eyebrow">Selected Engineering Work</span>
+            <h2 class="section-title">Featured Hardware &amp; Systems Projects</h2>
+            <p class="section-lead">End-to-end builds spanning custom mixed-signal PCBs, wearable optics, robotic actuation, biosignal acquisition, and clinical or field validation. Click any case study for architecture, schematics, and test results.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by domain">
+            <button class="filter-btn active" type="button" data-filter="all">All (4)</button>
+            <button class="filter-btn" type="button" data-filter="wearables">Wearables &amp; Optics</button>
+            <button class="filter-btn" type="button" data-filter="hardware">Hardware &amp; Robotics</button>
+            <button class="filter-btn" type="button" data-filter="biosignals">Biosignals &amp; Software</button>
+            <button class="filter-btn" type="button" data-filter="medtech">MedTech</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: LOTIS -->
+          <article class="project-card" data-tags="wearables hardware biosignals medtech">
+            <a href="projects/lotis.html" class="project-media light-mat" style="background: #d8dade; padding: 8px;">
+              <img src="assets/images/lotis/lotis-hardware.jpg" alt="LOTIS hardware flat-lay showing FPC connecting band, control module, rigid optical sensor patches, assembled probe, and 3D-printed fixation clips" />
+              <div class="card-badges">
+                <span class="badge badge-pub">Biosensors 2026</span>
+              </div>
+            </a>
+            <div class="project-body">
+              <div class="project-kicker">NYU Tandon PhD · Clinical Biophotonics Lab</div>
+              <h3><a href="projects/lotis.html">LOTIS — Wearable Multi-Finger Optical Tomography System</a></h3>
+              <p>
+                Led probe and board design, 3D-printed fixation, nRF52840 firmware, acquisition software, and clinical measurements for a modular rigid-PCB + FPC optical imaging array. Acquired patient datasets over USB and validated wireless BLE telemetry on the benchtop.
+              </p>
+              <div class="spec-pills">
+                <span class="spec-pill">Altium Rigid / FPC</span>
+                <span class="spec-pill">MAXM86161</span>
+                <span class="spec-pill">nRF52840 C</span>
+                <span class="spec-pill">USB Clinic / BLE Bench</span>
+              </div>
+              <div class="project-footer">
+                <span class="project-stat">SNR: <span>17 &rarr; 23 dB mean</span></span>
+                <a href="projects/lotis.html" class="case-link">Read Case Study &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: SATH Prosthetic Hand -->
+          <article class="project-card" data-tags="hardware medtech">
+            <a href="projects/sath-prosthesis.html" class="project-media light-mat">
+              <img src="assets/images/sath/sath-cad-assembly.png" alt="CAD assembly and cutaway views of the Self-Actuated Tenim Hand prosthetic device" />
+              <div class="card-badges">
+                <span class="badge badge-pub">ASME DMD 2021</span>
+                <span class="badge badge-dark">MSc Thesis · UCT</span>
+              </div>
+            </a>
+            <div class="project-body">
+              <div class="project-kicker">Robotics &amp; Mechatronics · University of Cape Town</div>
+              <h3><a href="projects/sath-prosthesis.html">Self-Actuated Tenim Hand (SATH) — Electromechanical Prosthesis</a></h3>
+              <p>
+                Fixed a non-anthropomorphic baseline grasp that pushed cylindrical objects out of the hand, then engineered a 280 N self-locking lead-screw linear actuator, 180° locking wrist, and hardware-interlocked limit switches validated across 26 AHAP grasp tasks.
+              </p>
+              <div class="spec-pills">
+                <span class="spec-pill">280 N Linear Actuator</span>
+                <span class="spec-pill">SolidWorks CAD</span>
+                <span class="spec-pill">Arduino / VNH2SP30</span>
+                <span class="spec-pill">AHAP Validation</span>
+              </div>
+              <div class="project-footer">
+                <span class="project-stat">AHAP: <span>75% GAS · 79% Grasp</span></span>
+                <a href="projects/sath-prosthesis.html" class="case-link">Read Case Study &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Mobile Cycling EMG -->
+          <article class="project-card" data-tags="hardware biosignals wearables">
+            <a href="projects/cycling-emg.html" class="project-media">
+              <img src="assets/images/emg/emg-scope.jpg" alt="Dual-channel oscilloscope capture of alternating Biceps Femoris and Vastus Lateralis sEMG contractions" />
+              <div class="card-badges">
+                <span class="badge badge-dark">Analog Front-End</span>
+                <span class="badge badge-dark">BSc Capstone · UCT</span>
+              </div>
+            </a>
+            <div class="project-body">
+              <div class="project-kicker">Biosignal Electronics &amp; Embedded DSP · UCT</div>
+              <h3><a href="projects/cycling-emg.html">Mobile Real-Time EMG Biofeedback System for Cyclists</a></h3>
+              <p>
+                Built a battery-powered 2-channel surface EMG front-end, magnetic crank-phase encoder, and multi-threaded Android biofeedback app—and diagnosed why 180° half-stroke averaging obscured the phase offset between antagonistic leg muscles.
+              </p>
+              <div class="spec-pills">
+                <span class="spec-pill">AD620A + DRL</span>
+                <span class="spec-pill">4.8–510 Hz LTspice</span>
+                <span class="spec-pill">1 kHz DAQ</span>
+                <span class="spec-pill">Java / Android</span>
+              </div>
+              <div class="project-footer">
+                <span class="project-stat">Bench sEMG: <span>2.6–2.8 Vpp</span></span>
+                <a href="projects/cycling-emg.html" class="case-link">Read Case Study &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: ZibiTracker -->
+          <article class="project-card" data-tags="hardware medtech">
+            <a href="projects/zibitracker.html" class="project-media">
+              <img src="assets/images/zibi/zibi-prototype-side.jpg" alt="3D-printed ZibiTracker emergency geolocator prototype housing an adrenaline auto-injector" />
+              <div class="card-badges">
+                <span class="badge badge-dark">Field-Tested Prototype</span>
+                <span class="badge badge-dark">MedTech Design · UCT</span>
+              </div>
+            </a>
+            <div class="project-body">
+              <div class="project-kicker">Medical Device Product Engineering · UCT</div>
+              <h3><a href="projects/zibitracker.html">ZibiTracker — Emergency Geolocator for Adrenaline Auto-Injectors</a></h3>
+              <p>
+                Built and field-tested a standalone GPS/GSM and spoken-alert attachment triggered by safety-cap removal—delivering initial SMS alerts in 23–26 s, outdoor fixes within 7–16 m, and +14 dB passive acoustic horn gain while documenting indoor GPS limits via FMEA.
+              </p>
+              <div class="spec-pills">
+                <span class="spec-pill">GPS / SIM800L GSM</span>
+                <span class="spec-pill">Passive Horn (+14 dB)</span>
+                <span class="spec-pill">4-Site Field Test</span>
+                <span class="spec-pill">FMEA &amp; Biodesign</span>
+              </div>
+              <div class="project-footer">
+                <span class="project-stat">Field Fix: <span>7–16 m · 74 dB SPL</span></span>
+                <a href="projects/zibitracker.html" class="case-link">Read Case Study &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Engineering & Venture Highlights -->
+        <div style="margin-top: 44px;">
+          <span class="eyebrow" style="margin-bottom: 16px;">Venture, Clinical Hardware &amp; Additional Builds</span>
+          <div class="highlights-grid">
+            <div class="highlight-card">
+              <div class="highlight-meta">
+                <span>NYU Spinout</span>
+                <span>2025 – Present</span>
+              </div>
+              <h4>Jointly Medical — Technical Lead &amp; Co-Founder</h4>
+              <p>Co-founded an NYU spinout translating the LOTIS wearable optical platform out of the lab—defining system architecture, electrical/firmware priorities, and clinical reliability trade-offs. Finalist out of 196 ventures in the NYU Entrepreneurs Challenge.</p>
+              <a class="inline-link" href="https://jointlymedical.com/" target="_blank" rel="noopener noreferrer">Visit jointlymedical.com &#8599;</a>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-meta">
+                <span>merSETA · UCT</span>
+                <span>2021</span>
+              </div>
+              <h4>Lead Engineer — Emergency Ventilator Project</h4>
+              <p>Directed a multidisciplinary hardware engineering team coordinating prototype integration with industry partners; executed formal hardware verification protocols, system-level testing, ISO-certified supplier selection, and regulatory documentation.</p>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-meta">
+                <span>Sensor Systems</span>
+                <span>2016–2021 · 2026</span>
+              </div>
+              <h4>Laxmeter Force Rig &amp; Wear OS PPG Logger</h4>
+              <p>Built and cadaver-validated the <strong>Laxmeter</strong> electromechanical load applicator with custom strain-gauge closed-loop force sensing (demoed for tech transfer), plus a <strong>Wear OS Kotlin</strong> app (Galaxy Watch4) logging raw green, red &amp; IR PPG channels via Samsung Health Sensor SDK.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Background</span>
+          <h2 class="section-title">Experience &amp; Education</h2>
+        </div>
+
+        <div class="two-col-split">
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-top">
+                <h3 class="timeline-role">Doctoral Researcher</h3>
+                <span class="timeline-dates">2021 – Present</span>
+              </div>
+              <div class="timeline-org">Clinical Biophotonics Laboratory, New York University · New York, NY</div>
+              <ul class="timeline-bullets">
+                <li>Owned probe and multilayer rigid, flex, and rigid-flex PCB design (Altium Designer), board bring-up, 3D-printed mechanical fixation, and clinical human-subject measurements across multiple hardware generations of LOTIS.</li>
+                <li>Integrated MAXM86161 optical analog front-ends (raising clinical SNR from 7–28 dB / 17 dB mean to 18–46 dB / 23 dB mean) and wrote interrupt-driven nRF52840 C firmware acquiring 384 measurements per frame at 1.25 Hz across three fingers (USB for patient measurements; BLE validated on the benchtop).</li>
+                <li>Built acquisition software and MATLAB optical sensitivity characterization tools, and processed dissertation clinical datasets with the lab’s established GENECIS reconstruction pipeline (collaborator Lara Pinar developed the real-time multispectral reconstruction algorithm).</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-top">
+                <h3 class="timeline-role">Technical Lead &amp; Co-Founder</h3>
+                <span class="timeline-dates">Oct 2025 – Present</span>
+              </div>
+              <div class="timeline-org"><a href="https://jointlymedical.com/" target="_blank" rel="noopener noreferrer">Jointly Medical</a> · New York, NY</div>
+              <ul class="timeline-bullets">
+                <li>Co-founded the NYU spinout commercializing wearable optical joint monitoring; translate clinical workflows into hardware/firmware product requirements and engineering roadmaps.</li>
+                <li>Selected as a Finalist out of 196 ventures in the NYU Entrepreneurs Challenge.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-top">
+                <h3 class="timeline-role">Lead Engineer, merSETA Ventilator Project</h3>
+                <span class="timeline-dates">Jan 2021 – Jul 2021</span>
+              </div>
+              <div class="timeline-org">Hosted at University of Cape Town · Cape Town, South Africa</div>
+              <ul class="timeline-bullets">
+                <li>Led multidisciplinary hardware team and industry manufacturing partners through prototype integration, formal hardware verification protocols, and regulatory documentation.</li>
+                <li>Vetted ISO-certified component suppliers, reviewed OEM specifications, and managed vendor integration prior to procurement.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-top">
+                <h3 class="timeline-role">Research Assistant</h3>
+                <span class="timeline-dates">Jun 2016 – Aug 2021</span>
+              </div>
+              <div class="timeline-org">Medical Devices Laboratory, University of Cape Town · Cape Town, South Africa</div>
+              <ul class="timeline-bullets">
+                <li>Designed and fabricated the Laxmeter electromechanical load applicator for knee stress radiography, instrumented with custom strain gauges for closed-loop force-feedback sensing and load calibration.</li>
+                <li>Supported benchtop and cadaver verification trials and demonstrated the prototype for technology transfer.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="edu-stack">
+            <div class="edu-card">
+              <span class="mono" style="font-size: 0.75rem; color: var(--accent);">Expected Dec 2026</span>
+              <h3 class="edu-degree">PhD in Biomedical Engineering</h3>
+              <div class="edu-school">New York University — Tandon School of Engineering</div>
+              <p class="edu-detail">Dissertation: <em>An Optical Tomography Imaging System for the Assessment of Musculoskeletal Conditions in Finger Joints</em>. Advisor: Prof. Andreas Hielscher.</p>
+            </div>
+
+            <div class="edu-card">
+              <span class="mono" style="font-size: 0.75rem; color: var(--accent);">2020</span>
+              <h3 class="edu-degree">MSc in Biomedical Engineering</h3>
+              <div class="edu-school">University of Cape Town</div>
+              <p class="edu-detail">Recipient of the National Research Foundation (NRF) Scarce Skills Fellowship. Thesis on electromechanical adaptation of a 3D-printed prosthetic hand (SATH).</p>
+            </div>
+
+            <div class="edu-card">
+              <span class="mono" style="font-size: 0.75rem; color: var(--accent);">2016</span>
+              <h3 class="edu-degree">BSc in Mechatronic Engineering</h3>
+              <div class="edu-school">University of Cape Town</div>
+              <p class="edu-detail">Capstone thesis on a mobile 2-channel surface EMG and magnetic crank-phase biofeedback system for cyclists.</p>
+            </div>
+
+            <div class="edu-card" style="border-color: var(--border-accent); background: linear-gradient(150deg, var(--bg-card), rgba(45, 212, 191, 0.05));">
+              <span class="mono" style="font-size: 0.75rem; color: var(--accent);">Teaching &amp; Recognition</span>
+              <h3 class="edu-degree" style="margin-top: 4px;">Leadership &amp; Awards</h3>
+              <p class="edu-detail" style="margin-bottom: 8px;"><strong>NYU Entrepreneurs Challenge Finalist</strong> (Top finalist out of 196 ventures, Jointly Medical).</p>
+              <p class="edu-detail" style="margin-bottom: 8px;"><strong>Winner, IARU Design-Thinking Challenge</strong> (2020) — Interdisciplinary assistive technology design.</p>
+              <p class="edu-detail"><strong>Teaching Assistant</strong> — Physics &amp; Control Systems Engineering, UCT (2017–2021).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications & Patent Section -->
+    <section id="publications" class="section section-border">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="eyebrow">IP &amp; Peer-Reviewed Output</span>
+            <h2 class="section-title">Patent Application &amp; Publications</h2>
+          </div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=etAIcI8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar &#8599;</a>
+            <a class="btn btn-ghost" href="https://orcid.org/0000-0001-6253-5164" target="_blank" rel="noopener noreferrer">ORCID Profile &#8599;</a>
+          </div>
+        </div>
+
+        <div class="pub-list">
+          <article class="pub-item">
+            <span class="pub-type patent">Provisional App.</span>
+            <div class="pub-content">
+              <h4>Modular Optical Imaging System for Monitoring of Joint Health</h4>
+              <p>Co-inventor on a U.S. provisional patent application filed December 2025; non-provisional application in preparation.</p>
+            </div>
+            <a class="pub-link" href="projects/lotis.html">LOTIS Overview</a>
+          </article>
+
+          <article class="pub-item">
+            <span class="pub-type">Journal · 2026</span>
+            <div class="pub-content">
+              <h4>Patient-Friendly Real-Time Optical Tomographic Imaging System (LOTIS) for Lupus Arthritis</h4>
+              <p><strong>M. A. Bardien</strong> (co-first author), L. Pinar, A. Marone, A. Nordmann-Gomes, L. Khalili, S. Suh, S. H. Kim, A. D. Askanase, and A. H. Hielscher · <em>Biosensors</em>, 16(4), 184 (2026).</p>
+            </div>
+            <a class="pub-link" href="https://doi.org/10.3390/bios16040184" target="_blank" rel="noopener noreferrer">DOI &#8599;</a>
+          </article>
+
+          <article class="pub-item">
+            <span class="pub-type">Optica · 2026</span>
+            <div class="pub-content">
+              <h4>Treatment Monitoring in the Joint Manifestations of Systemic Lupus Erythematosus using Diffuse Optical Tomography</h4>
+              <p><strong>M. A. Bardien</strong>, L. Pinar, A. Marone, et al. · <em>Optica Biophotonics Congress</em>, April 2026.</p>
+            </div>
+            <span class="mono" style="font-size: 0.76rem; color: var(--text-muted);">Conference</span>
+          </article>
+
+          <article class="pub-item">
+            <span class="pub-type">SPIE · 2025</span>
+            <div class="pub-content">
+              <h4>Assessing inflammation in the proximal interphalangeal joints of systemic lupus erythematosus patients with a flexible optical imaging system</h4>
+              <p><strong>M. A. Bardien</strong>, A. Marone, L. Khalili, et al. · <em>SPIE Optical Diagnostics and Sensing XXV</em>, March 2025.</p>
+            </div>
+            <span class="mono" style="font-size: 0.76rem; color: var(--text-muted);">Conference</span>
+          </article>
+
+          <article class="pub-item">
+            <span class="pub-type">ASME · 2021</span>
+            <div class="pub-content">
+              <h4>The Self Actuated Tenim Hand: The Conversion of a Body-Driven Prosthesis to an Electromechanically Actuated Device</h4>
+              <p><strong>M. A. Bardien</strong> and S. Sivarasu · <em>Proceedings of the ASME Design of Medical Devices Conference (BIOMED)</em>, 2021.</p>
+            </div>
+            <a class="pub-link" href="projects/sath-prosthesis.html">SATH Case Study</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Engineering Stack</span>
+          <h2 class="section-title">Technical Capabilities</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <div class="skill-group-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+              </div>
+              <h3>Sensors, Optics &amp; PCBs</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Altium Designer</span>
+              <span class="skill-tag">Rigid / Flex / Rigid-Flex PCBs</span>
+              <span class="skill-tag">Optical AFEs (MAXM86161)</span>
+              <span class="skill-tag">Low-Noise Analog (AD620, DRL)</span>
+              <span class="skill-tag">Custom Strain Gauges</span>
+              <span class="skill-tag">Closed-Loop Force Sensing</span>
+              <span class="skill-tag">LTspice Simulation</span>
+              <span class="skill-tag">Board Bring-Up &amp; Rework</span>
+              <span class="skill-tag">SNR &amp; Noise Characterization</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3>Embedded, DSP &amp; Modeling</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Embedded C / C++</span>
+              <span class="skill-tag">ARM Cortex-M (nRF52840)</span>
+              <span class="skill-tag">Interrupt-Driven Firmware</span>
+              <span class="skill-tag">I²C · SPI · UART · USB · BLE</span>
+              <span class="skill-tag">MATLAB &amp; App Designer</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Kotlin (Wear OS) &amp; Java</span>
+              <span class="skill-tag">NIRS / 3D Optical Sensitivity</span>
+              <span class="skill-tag">GENECIS Workflow</span>
+              <span class="skill-tag">Biosignal Processing &amp; ML</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <h3>Mechatronics &amp; Validation</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">SolidWorks &amp; Inventor</span>
+              <span class="skill-tag">Ergonomic Wearable Fixtures</span>
+              <span class="skill-tag">FDM / SLA 3D Printing</span>
+              <span class="skill-tag">CNC Machining</span>
+              <span class="skill-tag">Electromechanical Actuators</span>
+              <span class="skill-tag">Oscilloscopes &amp; Logic Analyzers</span>
+              <span class="skill-tag">ISO 13485 &amp; FMEA</span>
+              <span class="skill-tag">Benchtop, Cadaver &amp; IRB Trials</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-border">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <span class="eyebrow" style="margin-bottom: 8px;">Open to Opportunities</span>
+            <h2>Let’s Build Next-Generation Sensing Hardware</h2>
+            <p>
+              Completing my PhD in Biomedical Engineering at NYU Tandon (December 2026) and exploring full-time R&amp;D roles in wearable sensing, optical &amp; tactile hardware, robotics, and medical devices.
+            </p>
+            <div class="hero-links" style="margin-top: 18px;" aria-label="External Profiles">
+              <a class="profile-chip" href="https://www.linkedin.com/in/ameen-bardien" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+              <a class="profile-chip" href="https://scholar.google.com/citations?user=etAIcI8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar &#8599;</a>
+              <a class="profile-chip" href="https://orcid.org/0000-0001-6253-5164" target="_blank" rel="noopener noreferrer">ORCID &#8599;</a>
+              <a class="profile-chip" href="https://jointlymedical.com/" target="_blank" rel="noopener noreferrer">Jointly Medical &#8599;</a>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:ameenbardien@gmail.com">Email Ameen</a>
+            <button class="btn btn-secondary" type="button" data-copy-email="ameenbardien@gmail.com">
+              <span data-copy-label>Copy Email</span>
+            </button>
+            <a class="btn btn-ghost" href="assets/Ameen_Bardien_Resume.pdf" download="Ameen_Bardien_Resume.pdf">Download Résumé (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ameen Bardien · New York, NY</span>
+      <div class="footer-links">
+        <a href="mailto:ameenbardien@gmail.com">ameenbardien@gmail.com</a>
+        <a href="https://www.linkedin.com/in/ameen-bardien" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=etAIcI8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://orcid.org/0000-0001-6253-5164" target="_blank" rel="noopener noreferrer">ORCID</a>
+        <a href="https://jointlymedical.com/" target="_blank" rel="noopener noreferrer">Jointly Medical</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
